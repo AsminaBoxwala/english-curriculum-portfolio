@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:,">
-<title>Asmina Boxwala: Assessment, Teacher Training, ICSE &amp; Cambridge Year Plans</title>
+<title>Asmina Boxwala: Assessment, Teacher Training, ICSE, Cambridge, CBSE &amp; Maharashtra State Board Year Plans</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,650;0,8..60,750;1,8..60,500&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -18,6 +18,8 @@
     --train:#7a3e9d;--train-soft:#f1e9f8;
     --plan:#b34a24;--plan-soft:#fbeae2;
     --cam:#1d4e9e;--cam-soft:#e7eefa;
+    --cbse:#a4265c;--cbse-soft:#f9e8ef;
+    --state:#4d6b1f;--state-soft:#eef3e0;
   }
   html{scroll-behavior:smooth}
   body{margin:0;font-family:"Public Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
@@ -38,6 +40,8 @@
   nav.links a.dot-t{box-shadow:inset 0 -3px 0 var(--train)}
   nav.links a.dot-p{box-shadow:inset 0 -3px 0 var(--plan)}
   nav.links a.dot-c{box-shadow:inset 0 -3px 0 var(--cam)}
+  nav.links a.dot-b{box-shadow:inset 0 -3px 0 var(--cbse)}
+  nav.links a.dot-s{box-shadow:inset 0 -3px 0 var(--state)}
 
   .hero{background:var(--ink2);color:#dbe5f1;padding:56px 0 50px}
   .hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:44px;align-items:start}
@@ -54,7 +58,7 @@
   .pathmap b{font-size:17px;display:block;line-height:1.3}
   .pathmap span.sub{font-size:13.5px;color:#a9bdd3;display:block}
   .pathmap .go{margin-left:auto;color:#e9c46a;font-weight:800}
-  .n-a{color:#5fd3b8}.n-t{color:#cfa6ec}.n-p{color:#f5a583}.n-c{color:#93b8ec}
+  .n-a{color:#5fd3b8}.n-t{color:#cfa6ec}.n-p{color:#f5a583}.n-c{color:#93b8ec}.n-b{color:#f2a9c6}.n-s{color:#c3dd8f}
 
   .stats{border-bottom:1px solid var(--line)}
   .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding-top:20px;padding-bottom:20px}
@@ -68,9 +72,11 @@
   .sec-head p,.intro{margin:0;color:var(--muted);max-width:78ch;font-size:16.5px}
   .sec-head p strong{color:var(--ink)}
 
-  .fit{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:22px}
+  .fit{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:22px}
   .fit article{padding:20px 22px;border-left:1px solid var(--line)}
   .fit article:first-child{border-left:0}
+  .fit article:nth-child(4){border-left:0}
+  .fit article:nth-child(n+4){border-top:1px solid var(--line)}
   .fit h3{margin:0 0 6px;font-size:19px}
   .fit h3 i{font-style:normal;margin-right:8px}
   .fit p{margin:0;font-size:14.5px;color:var(--muted)}
@@ -80,6 +86,8 @@
   .pathway[data-path="training"]{--accent:var(--train);--accent-soft:var(--train-soft)}
   .pathway[data-path="plan"]{--accent:var(--plan);--accent-soft:var(--plan-soft)}
   .pathway[data-path="cambridge"]{--accent:var(--cam);--accent-soft:var(--cam-soft)}
+  .pathway[data-path="cbse"]{--accent:var(--cbse);--accent-soft:var(--cbse-soft)}
+  .pathway[data-path="stateboard"]{--accent:var(--state);--accent-soft:var(--state-soft)}
   .modules{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0 16px}
   .module{text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:18px 18px 15px;min-height:128px;display:flex;flex-direction:column;gap:6px;color:var(--ink)}
   .module:hover{border-color:var(--accent)}
@@ -127,6 +135,8 @@
   .tag-t{background:var(--train-soft);color:var(--train)}
   .tag-p{background:var(--plan-soft);color:var(--plan)}
   .tag-c{background:var(--cam-soft);color:var(--cam)}
+  .tag-b{background:var(--cbse-soft);color:var(--cbse)}
+  .tag-s{background:var(--state-soft);color:var(--state)}
   .tag-g{background:var(--gold-soft);color:var(--gold)}
   blockquote.work{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;font-family:"Source Serif 4",Georgia,serif;font-size:16.5px;color:var(--ink2)}
   blockquote.work footer{margin-top:10px;font-family:"Public Sans",sans-serif;font-size:13px;color:var(--muted)}
@@ -166,6 +176,8 @@
     .hero-grid{grid-template-columns:1fr;gap:30px}
     .fit{grid-template-columns:1fr 1fr}
     .fit article:nth-child(3){border-left:0}
+    .fit article:nth-child(4){border-left:1px solid var(--line)}
+    .fit article:nth-child(5){border-left:0}
     .fit article:nth-child(n+3){border-top:1px solid var(--line)}
   }
   @media (max-width:640px){
@@ -176,7 +188,7 @@
     .hero{padding:40px 0 38px}
     .stats .wrap{grid-template-columns:1fr 1fr;gap:16px 8px}
     .modules,.two,.detail-grid,.cols2,.fit{grid-template-columns:1fr}
-    .fit article{border-left:0;border-top:1px solid var(--line)}
+    .fit article,.fit article:nth-child(n){border-left:0;border-top:1px solid var(--line)}
     .fit article:first-child{border-top:0}
     .module{min-height:0}
     .detail,.block{padding:22px 18px}
@@ -211,10 +223,12 @@
       <span class="who"><b>Asmina Boxwala</b><span>English Curriculum Developer &amp; Teacher Lead</span></span>
     </a>
     <nav class="links" aria-label="Portfolio sections">
-      <a href="#assessment" class="dot-a">Assessment &amp; Rubrics</a>
-      <a href="#training" class="dot-t">Teacher Training</a>
-      <a href="#yearplan" class="dot-p">ICSE Year Plan</a>
-      <a href="#cambridge" class="dot-c">Cambridge Year Plan</a>
+      <a href="#assessment" class="dot-a">Assessment</a>
+      <a href="#training" class="dot-t">Training</a>
+      <a href="#yearplan" class="dot-p">ICSE</a>
+      <a href="#cambridge" class="dot-c">Cambridge</a>
+      <a href="#cbse" class="dot-b">CBSE</a>
+      <a href="#stateboard" class="dot-s">State Board</a>
       <a href="#credentials">Credentials</a>
     </nav>
   </div>
@@ -224,7 +238,7 @@
   <div class="wrap hero-grid">
     <div>
       <h1>Beyond the activities: how learning is <em>measured, taught and sequenced</em></h1>
-      <p class="lede">Classroom activities show what happens in a lesson. These four portfolios show the work around the lesson: <strong>how English learning is assessed fairly</strong>, <strong>how teachers are trained and coached to teach it</strong>, and <strong>how English is planned across two boards, ICSE Classes 6–10 and Cambridge Stages 7–9 into IGCSE, so each term builds on the last</strong>. Each is presented in detail: the design, the tools, worked examples and the evidence it produces.</p>
+      <p class="lede">Classroom activities show what happens in a lesson. These six portfolios show the work around the lesson: <strong>how English learning is assessed fairly</strong>, <strong>how teachers are trained and coached to teach it</strong>, and <strong>how English is planned across four boards, ICSE Classes 6–10, Cambridge Stages 7–9 into IGCSE, CBSE Classes 6–10 and Maharashtra State Board Standards 6–10, so each term builds on the last</strong>. Each is presented in detail: the design, the tools, worked examples and the evidence it produces.</p>
       <p class="byline">Asmina Boxwala · Navi Mumbai · Teaching and curriculum development since 2021</p>
     </div>
     <ol class="pathmap">
@@ -232,15 +246,17 @@
       <li><a href="#training"><span class="no n-t">02</span><span><b>Teacher Training Programme</b><span class="sub">Architecture over 12 weeks · Session plans · Observation · Coaching</span></span><span class="go">→</span></a></li>
       <li><a href="#yearplan"><span class="no n-p">03</span><span><b>ICSE Year Plan &amp; Scope and Sequence</b><span class="sub">Classes 6–10 progression · Term plans · Assessment calendar</span></span><span class="go">→</span></a></li>
       <li><a href="#cambridge"><span class="no n-c">04</span><span><b>Cambridge Year Plan &amp; Scope and Sequence</b><span class="sub">Stages 7–9 into IGCSE · First Language English · Literature in English</span></span><span class="go">→</span></a></li>
+      <li><a href="#cbse"><span class="no n-b">05</span><span><b>CBSE Year Plan &amp; Scope and Sequence</b><span class="sub">Classes 6–10 · NCERT texts · Competency based board pattern</span></span><span class="go">→</span></a></li>
+      <li><a href="#stateboard"><span class="no n-s">06</span><span><b>Maharashtra State Board Year Plan</b><span class="sub">Standards 6–10 · Balbharati texts · Activity based SSC pattern</span></span><span class="go">→</span></a></li>
     </ol>
   </div>
 </div>
 
 <div class="stats" aria-label="Portfolio at a glance">
   <div class="wrap">
-    <div class="stat"><b>4 portfolios</b><span>Assessment, teacher training, ICSE and Cambridge planning</span></div>
-    <div class="stat"><b>Classes 6–10</b><span>Full ICSE English progression, term by term</span></div>
-    <div class="stat"><b>Stages 7–9 to IGCSE</b><span>Cambridge Lower Secondary into First Language English</span></div>
+    <div class="stat"><b>6 portfolios</b><span>Assessment, teacher training and four board year plans</span></div>
+    <div class="stat"><b>4 boards</b><span>ICSE, Cambridge, CBSE and Maharashtra State Board</span></div>
+    <div class="stat"><b>Classes 6–10</b><span>School English planned through to every board year</span></div>
     <div class="stat"><b>12 weeks</b><span>Teacher training architecture with six modules</span></div>
   </div>
 </div>
@@ -248,7 +264,7 @@
 <main class="wrap">
 
   <section aria-labelledby="fit-h">
-    <h2 id="fit-h">How the four fit together</h2>
+    <h2 id="fit-h">How the six fit together</h2>
     <p class="intro">Each portfolio answers a different question a school leadership team asks, and each one feeds the next.</p>
     <div class="fit">
       <article>
@@ -270,6 +286,16 @@
         <p class="q">“Can it travel to another board?”</p>
         <h3><i style="color:var(--cam)">04</i>Cambridge year plan</h3>
         <p>The same design method, mapped to Cambridge framework objectives and IGCSE assessment objectives from Stage 7 to the examination years.</p>
+      </article>
+      <article>
+        <p class="q">“Does it match the national pattern?”</p>
+        <h3><i style="color:var(--cbse)">05</i>CBSE year plan</h3>
+        <p>NCERT texts taught for competency, not coverage: unseen reading, integrated grammar, literature with evidence and internal assessment planned across Classes 6–10.</p>
+      </article>
+      <article>
+        <p class="q">“Does it work for our State Board learners?”</p>
+        <h3><i style="color:var(--state)">06</i>Maharashtra State Board plan</h3>
+        <p>Balbharati texts and the activity based SSC pattern, planned so prose, poetry, writing skills and language study build steadily from Standard 6 to 10.</p>
       </article>
     </div>
   </section>
@@ -644,26 +670,207 @@
     </div>
   </section>
 
+  <!-- 05 CBSE -->
+  <section id="cbse" class="pathway" data-path="cbse">
+    <div class="sec-head">
+      <span class="sec-no" style="background:var(--cbse)">05</span>
+      <div>
+        <h2>CBSE Year Plan &amp; Scope and Sequence</h2>
+        <p>English planned around the <strong>NCERT texts</strong> and the <strong>competency based</strong> direction of the CBSE board pattern: learners read unseen passages with understanding, write for a purpose, use grammar inside real sentences, and answer literature questions with evidence rather than memorised notes. Classes 6–8 build the skills, Class 9 introduces the board pattern, and Class 10, <strong>English Language and Literature</strong>, converts them into examination performance alongside planned internal assessment. Select a stage to see it in full, then the sequence and term plans below.</p>
+      </div>
+    </div>
+    <div class="modules" data-modules="cbse" role="tablist" aria-label="CBSE year plan stages"></div>
+    <div class="detail" data-detail="cbse" role="tabpanel"></div>
+
+    <div class="block">
+      <h3>Scope and sequence: Classes 6 to 10</h3>
+      <p>Each strand is sequenced toward what the Class 10 paper actually asks: comprehension of texts never seen before, writing that fits its purpose and format, grammar applied rather than recited, and literature answers grounded in the prescribed prose, poetry and supplementary reading.</p>
+      <table>
+        <caption>Strand progression across the five years</caption>
+        <thead><tr><th>Strand</th><th>Class 6</th><th>Class 7</th><th>Class 8</th><th>Class 9</th><th>Class 10</th></tr></thead>
+        <tbody>
+          <tr><th>Reading</th><td data-label="Class 6">Gist, detail and first inference in NCERT and unseen texts</td><td data-label="Class 7">Inference with evidence; vocabulary from context</td><td data-label="Class 8">Unseen factual and discursive passages; summary skills</td><td data-label="Class 9">Board style comprehension, including case based and assertion reason items</td><td data-label="Class 10">Timed unseen passages; accuracy checked by error pattern</td></tr>
+          <tr><th>Writing</th><td data-label="Class 6">Planned paragraphs, notices and short messages</td><td data-label="Class 7">Letters, diary entries and descriptive paragraphs</td><td data-label="Class 8">Formal letters, articles and story writing with structure</td><td data-label="Class 9">Analytical paragraphs from data; formal letters in board format</td><td data-label="Class 10">Full writing section under time, planned and edited</td></tr>
+          <tr><th>Grammar</th><td data-label="Class 6">Sentence structure, tenses and agreement in context</td><td data-label="Class 7">Voice, narration and modals used in own writing</td><td data-label="Class 8">Clauses, reported speech and editing tasks</td><td data-label="Class 9">Integrated grammar: gap filling, editing and transformation</td><td data-label="Class 10">Accuracy under exam conditions, drilled from error logs</td></tr>
+          <tr><th>Literature</th><td data-label="Class 6">Respond to prose and poetry; retell with evidence</td><td data-label="Class 7">Character, theme and poetic devices tracked across texts</td><td data-label="Class 8">Extract questions; inference about character and theme</td><td data-label="Class 9">Prescribed prose, poetry and supplementary reader studied whole</td><td data-label="Class 10">Extract and long answers with quotations, comparative themes</td></tr>
+          <tr><th>Speaking &amp; listening</th><td data-label="Class 6">Structured talk, reading aloud and listening for detail</td><td data-label="Class 7">Presentations and discussion with reasons</td><td data-label="Class 8">Debate, role play and listening for attitude</td><td data-label="Class 9">Assessment of speaking and listening rehearsed and recorded</td><td data-label="Class 10">Confident assessed performance inside internal assessment</td></tr>
+          <tr><th>Internal assessment</th><td data-label="Class 6">Portfolio habits: best work kept, reflected on termly</td><td data-label="Class 7">Subject enrichment tasks linked to units</td><td data-label="Class 8">Projects and portfolio reviewed against criteria</td><td data-label="Class 9">Periodic tests, portfolio and enrichment on the board pattern</td><td data-label="Class 10">Internal assessment completed early, never left to the end</td></tr>
+        </tbody>
+      </table>
+      <p class="note">One design choice shapes the whole plan: NCERT chapters are taught as reading and thinking lessons first and examination material second. Learners who have genuinely understood a text can answer competency based questions on it; learners who have only memorised notes cannot.</p>
+    </div>
+
+    <div class="block plain">
+      <h3>Term plans: the board years</h3>
+      <p>Classes 9 and 10 are planned so the board pattern is familiar long before the examination, and internal assessment is spread across the year instead of gathered at the end.</p>
+      <table>
+        <caption>Class 9: meeting the board pattern</caption>
+        <thead><tr><th>Term</th><th>Language focus</th><th>Literature focus</th><th>Assessment</th></tr></thead>
+        <tbody>
+          <tr><th>Term 1</th><td data-label="Language">Unseen comprehension; analytical paragraph; tenses, voice and narration in context</td><td data-label="Literature">Prescribed prose and poetry: first reading, themes and evidence banks</td><td data-label="Assessment">Periodic test on the board pattern; portfolio started</td></tr>
+          <tr><th>Term 2</th><td data-label="Language">Formal letters; integrated grammar and editing; case based reading</td><td data-label="Literature">Supplementary reader completed; extract questions with quotations</td><td data-label="Assessment">Full paper in board format; speaking and listening assessed</td></tr>
+          <tr><th>Revision</th><td data-label="Language">Timed sections; grammar drills from error logs</td><td data-label="Literature">Comparative themes; long answers planned before writing</td><td data-label="Assessment">Annual examination; targets set for Class 10</td></tr>
+        </tbody>
+      </table>
+      <table style="margin-top:20px">
+        <caption>Class 10: from pattern to performance</caption>
+        <thead><tr><th>Term</th><th>Language focus</th><th>Literature focus</th><th>Assessment</th></tr></thead>
+        <tbody>
+          <tr><th>Term 1</th><td data-label="Language">Complete the syllabus early; writing formats secured</td><td data-label="Literature">All prescribed texts completed; quotation banks by theme</td><td data-label="Assessment">Periodic tests; internal assessment evidence gathered</td></tr>
+          <tr><th>Term 2</th><td data-label="Language">Full papers under time; competency based items reviewed by type</td><td data-label="Literature">Extract practice across prose and poetry; supplementary reader revision</td><td data-label="Assessment">Pre board examination; item analysis and target reviews</td></tr>
+          <tr><th>Revision</th><td data-label="Language">Revision cycles by error pattern; editing routines for the final minutes</td><td data-label="Literature">Timed long answers; evidence selected, not dumped</td><td data-label="Assessment">Final mocks against board marking standards</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="block">
+      <h3>Competency based design &amp; internal assessment</h3>
+      <div class="cols3">
+        <div class="card">
+          <span class="tag tag-b">Competency</span>
+          <h4>Questions that test thinking</h4>
+          <ul>
+            <li>Case based and source based reading practised from Class 8, not introduced in Class 10</li>
+            <li>Assertion and reason items taught as logic, with reasons defended aloud</li>
+            <li>Analytical writing from tables, charts and data, planned before drafting</li>
+            <li>Every internal paper blueprinted across reading, writing, grammar and literature</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag tag-b">Internal assessment</span>
+          <h4>Planned, not gathered</h4>
+          <ul>
+            <li>Periodic tests spread across terms, each followed by error pattern review</li>
+            <li>Portfolio built unit by unit: drafts, rewrites and reflections</li>
+            <li>Subject enrichment and speaking and listening scheduled inside the year plan</li>
+            <li>Criteria shared with learners before every assessed task</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag tag-b">Differentiation</span>
+          <h4>Support that fades</h4>
+          <ul>
+            <li>Word banks, formats and frames given early, removed by the board year</li>
+            <li>Reading texts graded; questions laddered from literal to inferential</li>
+            <li>Extension by depth: justify, compare, evaluate</li>
+            <li>Feedback with one next step, proved in a rewrite</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 MAHARASHTRA STATE BOARD -->
+  <section id="stateboard" class="pathway" data-path="stateboard">
+    <div class="sec-head">
+      <span class="sec-no" style="background:var(--state)">06</span>
+      <div>
+        <h2>Maharashtra State Board Year Plan &amp; Scope and Sequence</h2>
+        <p>English planned around the <strong>Balbharati textbooks</strong> and the <strong>activity based</strong> pattern of the Maharashtra SSC examination: learners work with prose and poetry through factual, inference and personal response questions, appreciate poems in their own words, and build the writing skills and language study the paper rewards. Standards 6–8 build confidence in listening, speaking, reading and writing; Standard 9 meets the SSC pattern; Standard 10 converts it into examination performance. The plan serves both <strong>English First Language</strong> and <strong>English Second or Third Language</strong> learners, with expectations and support adjusted to the pathway. Select a stage to see it in full, then the sequence and term plans below.</p>
+      </div>
+    </div>
+    <div class="modules" data-modules="stateboard" role="tablist" aria-label="Maharashtra State Board year plan stages"></div>
+    <div class="detail" data-detail="stateboard" role="tabpanel"></div>
+
+    <div class="block">
+      <h3>Scope and sequence: Standards 6 to 10</h3>
+      <p>Each strand is sequenced toward what the SSC paper actually asks: understanding prose and poetry well enough to infer and respond personally, writing in the required formats for a stated purpose, and language study applied inside sentences rather than recited as rules.</p>
+      <table>
+        <caption>Strand progression across the five years</caption>
+        <thead><tr><th>Strand</th><th>Standard 6</th><th>Standard 7</th><th>Standard 8</th><th>Standard 9</th><th>Standard 10</th></tr></thead>
+        <tbody>
+          <tr><th>Prose</th><td data-label="Standard 6">Read, retell and answer factual questions with support</td><td data-label="Standard 7">Inference and vocabulary in context; character and message</td><td data-label="Standard 8">Personal response supported by the text; summary skills</td><td data-label="Standard 9">Kumarbharati prose in SSC activity format: factual, inference, response</td><td data-label="Standard 10">Unseen and seen passages under time; mind mapping and summary</td></tr>
+          <tr><th>Poetry</th><td data-label="Standard 6">Enjoy, recite and respond to poems personally</td><td data-label="Standard 7">Theme, rhyme and simple figures of speech</td><td data-label="Standard 8">Appreciation in own words: theme, language and favourite lines</td><td data-label="Standard 9">Poetry appreciation in SSC format, with evidence from the poem</td><td data-label="Standard 10">Seen and unseen poems; appreciation written independently</td></tr>
+          <tr><th>Rapid reading</th><td data-label="Standard 6">Short stories read for pleasure and retelling</td><td data-label="Standard 7">Supplementary reading with character tracking</td><td data-label="Standard 8">Longer texts; viewpoint and message discussed</td><td data-label="Standard 9">Rapid reading texts answered in activity format</td><td data-label="Standard 10">Rapid reading revision by theme, character and message</td></tr>
+          <tr><th>Writing skills</th><td data-label="Standard 6">Paragraphs, notices and short letters with frames</td><td data-label="Standard 7">Letters, diary entries and story writing</td><td data-label="Standard 8">Reports, speeches, dialogues and information transfer</td><td data-label="Standard 9">SSC formats secured: letter and email, report, speech, dialogue, story</td><td data-label="Standard 10">Full writing section under time, formats chosen wisely</td></tr>
+          <tr><th>Language study</th><td data-label="Standard 6">Parts of speech, tenses and sentence building in context</td><td data-label="Standard 7">Voice, narration and degrees of comparison</td><td data-label="Standard 8">Clauses, transformation and punctuation for meaning</td><td data-label="Standard 9">Language study in SSC item types, applied to unseen sentences</td><td data-label="Standard 10">Accuracy drilled from error logs under exam conditions</td></tr>
+          <tr><th>Listening &amp; speaking</th><td data-label="Standard 6">Listening for detail; short structured talk</td><td data-label="Standard 7">Presentations, role play and reading aloud</td><td data-label="Standard 8">Discussion, debate and oral presentation</td><td data-label="Standard 9">Oral and internal assessment formats rehearsed</td><td data-label="Standard 10">Confident assessed performance, completed on schedule</td></tr>
+        </tbody>
+      </table>
+      <p class="note">One design choice shapes the whole plan: personal response is taught, not hoped for. Learners practise saying what they think about a text and proving it from the text, from Standard 6 onward, so the SSC response questions reward a habit instead of demanding a performance they have never rehearsed.</p>
+    </div>
+
+    <div class="block plain">
+      <h3>Term plans: the SSC years</h3>
+      <p>Standards 9 and 10 are planned so every activity type in the SSC paper is familiar long before the examination, and oral and internal work is completed inside the year rather than at the end.</p>
+      <table>
+        <caption>Standard 9: meeting the SSC pattern</caption>
+        <thead><tr><th>Term</th><th>Prose, poetry &amp; rapid reading</th><th>Writing &amp; language study</th><th>Assessment</th></tr></thead>
+        <tbody>
+          <tr><th>Term 1</th><td data-label="Texts">Kumarbharati prose and poetry: factual and inference activities; appreciation introduced</td><td data-label="Writing">Letters and email, dialogue writing; tenses, voice and narration in context</td><td data-label="Assessment">Unit tests in SSC activity format; oral work begun</td></tr>
+          <tr><th>Term 2</th><td data-label="Texts">Personal response and summary; rapid reading completed</td><td data-label="Writing">Report, speech and story writing; transformation and clauses</td><td data-label="Assessment">Full paper in SSC format; error pattern review</td></tr>
+          <tr><th>Revision</th><td data-label="Texts">Unseen passages and poems attempted with the same routines</td><td data-label="Writing">Timed writing; language study drills from error logs</td><td data-label="Assessment">Annual examination; targets set for Standard 10</td></tr>
+        </tbody>
+      </table>
+      <table style="margin-top:20px">
+        <caption>Standard 10: from pattern to performance</caption>
+        <thead><tr><th>Term</th><th>Prose, poetry &amp; rapid reading</th><th>Writing &amp; language study</th><th>Assessment</th></tr></thead>
+        <tbody>
+          <tr><th>Term 1</th><td data-label="Texts">Complete the syllabus early; evidence and theme notes organised</td><td data-label="Writing">All writing formats secured; information transfer and summary practised</td><td data-label="Assessment">Unit tests; oral and internal assessment evidence gathered</td></tr>
+          <tr><th>Term 2</th><td data-label="Texts">Full papers under time; appreciation and response reviewed by criteria</td><td data-label="Writing">Writing choices planned for marks and time; language study accuracy</td><td data-label="Assessment">Preliminary examination; item analysis and target reviews</td></tr>
+          <tr><th>Revision</th><td data-label="Texts">Revision by theme and error pattern, not by rereading everything</td><td data-label="Writing">Final timed papers; editing routines for the last minutes</td><td data-label="Assessment">Final mocks against SSC marking standards</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="block">
+      <h3>Activity based design &amp; language pathways</h3>
+      <div class="cols3">
+        <div class="card">
+          <span class="tag tag-s">Activity based</span>
+          <h4>Taught the way it is asked</h4>
+          <ul>
+            <li>Factual, inference and personal response questions practised as separate moves</li>
+            <li>Poetry appreciation built line by line: theme, language, favourite lines, message</li>
+            <li>Mind mapping, summary and information transfer taught as routines with steps</li>
+            <li>Every internal paper blueprinted across prose, poetry, rapid reading, writing and language study</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag tag-s">Pathways</span>
+          <h4>First Language or Second Language</h4>
+          <ul>
+            <li>Same texts and outcomes, with support and expected depth adjusted to the pathway</li>
+            <li>Vocabulary and sentence frames front loaded for Second and Third Language learners</li>
+            <li>First Language learners extended through evaluation, comparison and independent appreciation</li>
+            <li>Marathi and Hindi used as bridges for meaning, then set aside as English grows</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag tag-s">Confidence</span>
+          <h4>English learners can use</h4>
+          <ul>
+            <li>Listening and speaking in every unit, not only before oral assessment</li>
+            <li>Reading aloud, role play and presentation built into term plans</li>
+            <li>Feedback with one next step, proved in a rewrite</li>
+            <li>Support tiered by scaffold, never by expectation</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- CREDENTIALS -->
   <section id="credentials">
     <div class="sec-head">
       <div>
         <h2>Experience &amp; credentials</h2>
-        <p>The roles behind these four portfolios, and the qualifications that support them.</p>
+        <p>The roles behind these six portfolios, and the qualifications that support them.</p>
       </div>
     </div>
     <div class="two">
       <div class="panel">
         <h3>Roles</h3>
         <ul>
-          <li><b>Teacher Lead, Visghwajyot High School</b><span>Since March 2025 · Lesson plan review, classroom observation, training, appraisal</span></li>
-          <li><b>ICSE English Teacher, Visghwajyot High School</b><span>Since May 2025 · Curriculum, lesson plans, assessments</span></li>
-          <li><b>SAT &amp; GRE Verbal, Virtuoso Overseas</b><span>Previously</span></li>
-          <li><b>Language Teacher, Learn Language School &amp; Career Crafters</b><span>Previously</span></li>
+          <li><b>Curriculum Developer, Imperial Overseas</b><span>June 2025 to present</span></li>
+          <li><b>Curriculum Development / Teacher Lead, Vishwajyot High School</b><span>March 2025 to present · Lesson plan review, classroom observation, training, appraisal</span></li>
+          <li><b>SAT &amp; GRE Verbal, Virtuoso Overseas</b><span>January 2024 to April 2025</span></li>
+          <li><b>Teacher, Learn Language School</b><span>June 2023 to January 2024</span></li>
+          <li><b>Teacher, Career Crafters</b><span>May 2021 to December 2023</span></li>
         </ul>
         <h3 style="margin-top:24px">Design method</h3>
         <ul>
-          <li>Backward Design and ADDIE, applied across all four portfolios, ICSE and Cambridge</li>
+          <li>Backward Design and ADDIE, applied across all six portfolios and all four boards</li>
           <li>Competency mapping, analytic rubrics, differentiated instruction</li>
           <li>Google Classroom, Moodle and Canvas course design</li>
         </ul>
@@ -671,15 +878,19 @@
       <div class="panel">
         <h3>Certifications</h3>
         <ul>
-          <li>ETS TOEFL and GRE trainer credentials</li>
-          <li>PTE, OET and LanguageCert trainer credentials</li>
-          <li>TESOL / TEFL certificate of 120 hours</li>
-          <li>Korean language certificate</li>
+          <li><b>ETS GRE Trainer</b><span>February 2025</span></li>
+          <li><b>LanguageCert Trainer</b><span>November 2024</span></li>
+          <li><b>ETS TOEFL Trainer</b><span>September 2024</span></li>
+          <li><b>TESOL / TEFL Certificate, 120 hours</b><span>September 2024</span></li>
+          <li><b>OET Trainer</b><span>September 2024</span></li>
+          <li><b>PTE Trainer</b><span>September 2024</span></li>
+          <li><b>IDP IELTS Trainer</b><span>April 2023</span></li>
+          <li><b>Korean Language Certificate</b><span>July 2021</span></li>
         </ul>
         <h3 style="margin-top:24px">Education</h3>
         <ul>
-          <li><b>MA in English Literature</b><span>In progress since July 2025</span></li>
-          <li><b>B.Ed. (English and History)</b><span>In progress since July 2025</span></li>
+          <li><b>MA in English Literature</b><span>2025 to present</span></li>
+          <li><b>B.Ed. (English and History)</b><span>2024 to 2026 · Completed</span></li>
           <li><b>Masters in Sociology</b><span>Completed May 2024</span></li>
           <li><b>Bachelors in Arabic Language</b><span>Completed May 2024</span></li>
         </ul>
@@ -694,7 +905,7 @@
   <div class="cta">
     <div>
       <h2>Curriculum a school can actually teach from</h2>
-      <p>Based in Navi Mumbai, working across school and language institute settings. Full files behind this site (blueprints, rubrics, session plans, observation tools and complete ICSE and Cambridge year plans) are available on request.</p>
+      <p>Based in Navi Mumbai, working across school and language institute settings. Full files behind this site (blueprints, rubrics, session plans, observation tools and complete ICSE, Cambridge, CBSE and Maharashtra State Board year plans) are available on request.</p>
     </div>
     <div class="actions">
       <button class="btn" type="button" id="copyBtn">Copy profile summary</button>
@@ -707,7 +918,7 @@
 <footer class="site">
   <div class="wrap">
     <span>Asmina Boxwala · English Curriculum Developer &amp; Teacher Lead · Navi Mumbai, India</span>
-    <span>Assessment &amp; Rubrics · Teacher Training · ICSE Year Plan · Cambridge Year Plan</span>
+    <span>Assessment &amp; Rubrics · Teacher Training · ICSE · Cambridge · CBSE · Maharashtra State Board</span>
   </div>
 </footer>
 
@@ -961,6 +1172,130 @@ var PATHWAYS = {
         prompt:"Point, quotation, explanation." },
       fade:["Guided annotation","Evidence banks given","Learners build their own banks","Independent unseen answers"],
       evidence:"Timed responses across set and unseen texts, moderated against published mark schemes." }
+  ],
+  cbse: [
+    { no:"Area 1", title:"Classes 6–8 · Foundations",
+      short:"NCERT texts read for meaning, grammar inside sentences, writing with purpose",
+      outcome:"Learners build the habits the board pattern rewards: reading unseen texts with understanding, writing in clear formats, and using grammar accurately in their own sentences.",
+      activities:[
+        "<b>Reading for meaning</b>: NCERT prose and poetry taught as thinking lessons, with inference and evidence from Class 6",
+        "<b>Writing with formats</b>: notices, letters, diary entries, articles and stories, planned before drafting",
+        "<b>Grammar in context</b>: tenses, voice, narration and clauses practised inside texts and own writing",
+        "<b>Speaking and listening</b>: structured talk, presentations and listening tasks in every unit"
+      ],
+      sequence:["Read and discuss","Notice how the text works","Write in the same form","Review against criteria"],
+      sample:{ title:"Foundation principle",
+        body:"A Class 7 learner who can infer why a character acted, and point to the line that proves it, is already preparing for competency based questions.",
+        prompt:"Understand first, memorise never." },
+      fade:["Frames and word banks","Checklists of features","Prompt and plan only","Independent writing"],
+      evidence:"Unit portfolios with drafts and rewrites, and reading tasks scored by rubric." },
+    { no:"Area 2", title:"Class 9 · The Bridge",
+      short:"Board pattern introduced while stakes are still low",
+      outcome:"Learners meet every Class 10 task type a year early: unseen comprehension, analytical writing, integrated grammar and literature answers with evidence.",
+      activities:[
+        "<b>Unseen comprehension</b>: factual, discursive and case based passages answered under gentle time pressure",
+        "<b>Analytical paragraph</b>: writing from tables, charts and data, selecting points before drafting",
+        "<b>Integrated grammar</b>: gap filling, editing and transformation in connected text",
+        "<b>Literature whole</b>: prescribed prose, poetry and supplementary reader with evidence banks built while reading"
+      ],
+      sequence:["Task type taught","Practised with support","Attempted under time","Reviewed by error pattern"],
+      sample:{ title:"Bridge principle",
+        body:"Assertion and reason items fail when learners guess. Class 9 teaches them as logic: is each statement true, and does one explain the other?",
+        prompt:"Reason it, do not guess it." },
+      fade:["Worked examples together","Partially completed tasks","Full tasks, untimed review","Board format papers"],
+      evidence:"Periodic test results by section, with targets carried into Class 10." },
+    { no:"Area 3", title:"Class 10 · Board Readiness",
+      short:"Syllabus finished early; full papers, pre boards, revision by error pattern",
+      outcome:"The final year converts knowledge into performance: reading, writing, grammar and literature practised as one timed paper, with revision targeted at each learner’s costliest errors.",
+      activities:[
+        "<b>Early completion</b>: all prescribed texts and writing formats secured in Term 1",
+        "<b>Competency based practice</b>: case based reading, assertion reason and analytical writing reviewed by item type",
+        "<b>Pre board discipline</b>: full papers marked to board standards, followed by item analysis",
+        "<b>Revision from error logs</b>: drills target the two patterns costing each learner the most marks"
+      ],
+      sequence:["Complete and consolidate","Pre board examination","Targeted revision cycles","Final mocks and targets"],
+      sample:{ title:"Readiness principle",
+        body:"Two learners with the same pre board score need different revision. The error log, not the score, decides what each one practises next.",
+        prompt:"Revise the pattern, not the whole syllabus." },
+      fade:["Revision led by the teacher","Group target sessions","Individual plans","Independent, ready for the exam"],
+      evidence:"Pre board trajectories, error logs and final target reviews." },
+    { no:"Area 4", title:"Internal Assessment",
+      short:"Periodic tests, portfolio, enrichment and speaking and listening, planned across the year",
+      outcome:"Internal assessment is evidence gathered steadily, not marks assembled at the end: every component is scheduled, criteria are shared in advance, and learners can see their own growth.",
+      activities:[
+        "<b>Periodic tests</b>: spread across terms, blueprinted and followed by feedback learners act on",
+        "<b>Portfolio</b>: drafts, rewrites and reflections kept unit by unit, reviewed termly",
+        "<b>Subject enrichment</b>: projects and activities that deepen units rather than decorate them",
+        "<b>Speaking and listening</b>: rehearsed, assessed and recorded inside the year plan"
+      ],
+      sequence:["Criteria shared first","Evidence gathered by unit","Reviewed with the learner","Completed before the board term"],
+      sample:{ title:"Assessment principle",
+        body:"A portfolio that shows a weak first draft, feedback, and a stronger rewrite proves learning better than a folder of perfect final copies.",
+        prompt:"Show the growth, not only the result." },
+      fade:["Teacher curates evidence","Learner selects with guidance","Learner reflects independently","Portfolio owned by the learner"],
+      evidence:"Portfolios, enrichment records and speaking and listening assessments completed on schedule." }
+  ],
+  stateboard: [
+    { no:"Area 1", title:"Standards 6–8 · Foundations",
+      short:"Balbharati texts, confidence in all four skills, personal response from the start",
+      outcome:"Learners read, speak, listen and write with growing confidence, and learn early to say what they think about a text and prove it from the text.",
+      activities:[
+        "<b>Prose and poetry with response</b>: factual questions first, then inference, then personal response with support",
+        "<b>Writing with frames</b>: paragraphs, letters, notices, reports and stories, planned before drafting",
+        "<b>Language study in context</b>: tenses, voice, narration and clauses practised inside real sentences",
+        "<b>Listening and speaking weekly</b>: reading aloud, role play, presentation and discussion in every unit"
+      ],
+      sequence:["Read and discuss","Respond with evidence","Write in the same form","Review against criteria"],
+      sample:{ title:"Foundation principle",
+        body:"A Standard 7 learner who can say which line of a poem they liked and why is already learning poetry appreciation.",
+        prompt:"Opinion plus evidence, from the beginning." },
+      fade:["Frames and word banks","Sentence starters only","Prompt and plan only","Independent response"],
+      evidence:"Unit portfolios and oral work records showing growth in all four skills." },
+    { no:"Area 2", title:"Standard 9 · The Bridge",
+      short:"Kumarbharati texts and the SSC activity pattern, met a year early",
+      outcome:"Learners meet every SSC activity type while stakes are still low: prose activities, poetry appreciation, rapid reading, writing formats and language study items.",
+      activities:[
+        "<b>Prose activities</b>: factual, inference, vocabulary and personal response taught as separate moves",
+        "<b>Poetry appreciation</b>: theme, language, figures of speech and favourite lines, in the learner’s own words",
+        "<b>Writing formats secured</b>: letter and email, report, speech, dialogue, story and information transfer",
+        "<b>Summary and mind mapping</b>: taught as step by step routines, practised on seen and unseen passages"
+      ],
+      sequence:["Activity type taught","Practised with support","Attempted under time","Reviewed by criteria"],
+      sample:{ title:"Bridge principle",
+        body:"Appreciation is not a memorised paragraph. Standard 9 teaches learners to build one: what the poem is about, how the language works, which lines stay with them and why.",
+        prompt:"Build the appreciation, do not borrow it." },
+      fade:["Worked examples together","Partially completed activities","Full activities, untimed review","SSC format papers"],
+      evidence:"Unit test results by activity type, with targets carried into Standard 10." },
+    { no:"Area 3", title:"Standard 10 · SSC Readiness",
+      short:"Syllabus finished early; preliminaries, timed papers, revision by error pattern",
+      outcome:"The final year converts familiarity into performance: the full paper practised under time, writing choices made wisely, and revision targeted at each learner’s costliest errors.",
+      activities:[
+        "<b>Early completion</b>: prose, poetry and rapid reading secured in Term 1, notes organised by theme",
+        "<b>Preliminary examination discipline</b>: full papers marked to SSC standards, followed by item analysis",
+        "<b>Writing choices</b>: learners taught to choose questions they can answer best in the time available",
+        "<b>Revision from error logs</b>: language study and writing drills target the patterns costing the most marks"
+      ],
+      sequence:["Complete and consolidate","Preliminary examination","Targeted revision cycles","Final mocks and targets"],
+      sample:{ title:"Readiness principle",
+        body:"In the writing section, choosing well is a skill. Learners practise judging which format they can do best before they write a word.",
+        prompt:"Choose wisely, then write well." },
+      fade:["Revision led by the teacher","Group target sessions","Individual plans","Independent, ready for the exam"],
+      evidence:"Preliminary trajectories, error logs and final target reviews." },
+    { no:"Area 4", title:"Oral Work & Language Pathways",
+      short:"Listening and speaking assessed with confidence; First and Second Language learners both served",
+      outcome:"Oral and internal work is prepared steadily through the year, and learners on First Language and Second or Third Language pathways are taught toward the same outcomes with the right level of support.",
+      activities:[
+        "<b>Oral preparation all year</b>: reading aloud, conversation, presentation and listening tasks inside term plans",
+        "<b>Pathway aware support</b>: vocabulary and sentence frames front loaded where English is a second or third language",
+        "<b>Extension for First Language learners</b>: evaluation, comparison and independent appreciation of unseen texts",
+        "<b>Home language as a bridge</b>: Marathi and Hindi used to secure meaning, then set aside as English grows"
+      ],
+      sequence:["Support given openly","Support reduced by plan","Independent practice","Assessed performance"],
+      sample:{ title:"Pathway principle",
+        body:"The destination is the same for every learner: English they can read, write, speak and think in. Only the scaffolding differs.",
+        prompt:"Same outcome, right support." },
+      fade:["Frames and rehearsal","Prompt cards only","Independent preparation","Confident assessed performance"],
+      evidence:"Oral assessment records and internal work completed on schedule for every pathway." }
   ]
 };
 
@@ -1009,11 +1344,13 @@ var copyBtn = document.getElementById("copyBtn");
 var copyNote = document.getElementById("copyNote");
 copyBtn.addEventListener("click", function(){
   var text = "Asmina Boxwala, English Curriculum Developer & Teacher Lead, Navi Mumbai. " +
-    "Four detailed portfolios: (1) Assessment & Rubrics: ICSE paper blueprints, question design standards, six analytic rubrics, marking and moderation; " +
+    "Six detailed portfolios: (1) Assessment & Rubrics: ICSE paper blueprints, question design standards, six analytic rubrics, marking and moderation; " +
     "(2) Teacher Training Programme: six modules over twelve weeks, session design of 90 minutes, classroom observation and coaching; " +
     "(3) ICSE Year Plan & Scope and Sequence: Classes 6 to 10 progression across vocabulary, reading, critical thinking, grammar, writing, speaking/listening and literature, with term plans and an assessment calendar; " +
-    "(4) Cambridge Year Plan & Scope and Sequence: Lower Secondary Stages 7 to 9 into IGCSE First Language English (0500) and Literature in English (0475), mapped to framework and assessment objectives, with term plans for Years 10 and 11. " +
-    "Teacher Lead and ICSE English Teacher at Visghwajyot High School; ETS TOEFL/GRE, PTE, OET and LanguageCert trainer credentials; TESOL/TEFL certificate of 120 hours.";
+    "(4) Cambridge Year Plan & Scope and Sequence: Lower Secondary Stages 7 to 9 into IGCSE First Language English (0500) and Literature in English (0475), mapped to framework and assessment objectives, with term plans for Years 10 and 11; " +
+    "(5) CBSE Year Plan & Scope and Sequence: Classes 6 to 10 around NCERT texts, competency based reading, writing, integrated grammar and literature, with internal assessment and term plans for the board years; " +
+    "(6) Maharashtra State Board Year Plan & Scope and Sequence: Standards 6 to 10 around Balbharati texts and the activity based SSC pattern, covering prose, poetry, rapid reading, writing skills and language study. " +
+    "Curriculum Developer at Imperial Overseas (June 2025 to present) and Curriculum Development / Teacher Lead at Vishwajyot High School (March 2025 to present). B.Ed. 2024 to 2026, completed; MA in English Literature 2025 to present. Certifications include ETS GRE Trainer (February 2025), LanguageCert Trainer (November 2024), ETS TOEFL Trainer, 120 hour TESOL/TEFL, OET Trainer and PTE Trainer (all September 2024), IDP IELTS Trainer (April 2023) and Korean Language Certificate (July 2021).";
   function done(){ copyNote.textContent = "Profile summary copied."; }
   function fail(){ copyNote.textContent = "Copy did not work here. The summary is in the Credentials section above."; }
   if (navigator.clipboard && navigator.clipboard.writeText) {
