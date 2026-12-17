@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:,">
-<title>Asmina Boxwala: Assessment, Teacher Training &amp; ICSE Year Plan</title>
+<title>Asmina Boxwala: Assessment, Teacher Training, ICSE &amp; Cambridge Year Plans</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,650;0,8..60,750;1,8..60,500&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -17,6 +17,7 @@
     --assess:#0e6e5c;--assess-soft:#e3f2ee;
     --train:#7a3e9d;--train-soft:#f1e9f8;
     --plan:#b34a24;--plan-soft:#fbeae2;
+    --cam:#1d4e9e;--cam-soft:#e7eefa;
   }
   html{scroll-behavior:smooth}
   body{margin:0;font-family:"Public Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
@@ -36,6 +37,7 @@
   nav.links a.dot-a{box-shadow:inset 0 -3px 0 var(--assess)}
   nav.links a.dot-t{box-shadow:inset 0 -3px 0 var(--train)}
   nav.links a.dot-p{box-shadow:inset 0 -3px 0 var(--plan)}
+  nav.links a.dot-c{box-shadow:inset 0 -3px 0 var(--cam)}
 
   .hero{background:var(--ink2);color:#dbe5f1;padding:56px 0 50px}
   .hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:44px;align-items:start}
@@ -52,7 +54,7 @@
   .pathmap b{font-size:17px;display:block;line-height:1.3}
   .pathmap span.sub{font-size:13.5px;color:#a9bdd3;display:block}
   .pathmap .go{margin-left:auto;color:#e9c46a;font-weight:800}
-  .n-a{color:#5fd3b8}.n-t{color:#cfa6ec}.n-p{color:#f5a583}
+  .n-a{color:#5fd3b8}.n-t{color:#cfa6ec}.n-p{color:#f5a583}.n-c{color:#93b8ec}
 
   .stats{border-bottom:1px solid var(--line)}
   .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding-top:20px;padding-bottom:20px}
@@ -66,7 +68,7 @@
   .sec-head p,.intro{margin:0;color:var(--muted);max-width:78ch;font-size:16.5px}
   .sec-head p strong{color:var(--ink)}
 
-  .fit{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:22px}
+  .fit{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:22px}
   .fit article{padding:20px 22px;border-left:1px solid var(--line)}
   .fit article:first-child{border-left:0}
   .fit h3{margin:0 0 6px;font-size:19px}
@@ -77,6 +79,7 @@
   .pathway{--accent:var(--assess);--accent-soft:var(--assess-soft)}
   .pathway[data-path="training"]{--accent:var(--train);--accent-soft:var(--train-soft)}
   .pathway[data-path="plan"]{--accent:var(--plan);--accent-soft:var(--plan-soft)}
+  .pathway[data-path="cambridge"]{--accent:var(--cam);--accent-soft:var(--cam-soft)}
   .modules{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0 16px}
   .module{text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:18px 18px 15px;min-height:128px;display:flex;flex-direction:column;gap:6px;color:var(--ink)}
   .module:hover{border-color:var(--accent)}
@@ -123,6 +126,7 @@
   .tag-a{background:var(--assess-soft);color:var(--assess)}
   .tag-t{background:var(--train-soft);color:var(--train)}
   .tag-p{background:var(--plan-soft);color:var(--plan)}
+  .tag-c{background:var(--cam-soft);color:var(--cam)}
   .tag-g{background:var(--gold-soft);color:var(--gold)}
   blockquote.work{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;font-family:"Source Serif 4",Georgia,serif;font-size:16.5px;color:var(--ink2)}
   blockquote.work footer{margin-top:10px;font-family:"Public Sans",sans-serif;font-size:13px;color:var(--muted)}
@@ -160,9 +164,9 @@
     .detail-grid{grid-template-columns:1fr 1fr}
     .cols3{grid-template-columns:1fr}
     .hero-grid{grid-template-columns:1fr;gap:30px}
-    .fit{grid-template-columns:1fr}
-    .fit article{border-left:0;border-top:1px solid var(--line)}
-    .fit article:first-child{border-top:0}
+    .fit{grid-template-columns:1fr 1fr}
+    .fit article:nth-child(3){border-left:0}
+    .fit article:nth-child(n+3){border-top:1px solid var(--line)}
   }
   @media (max-width:640px){
     .nav{flex-wrap:wrap;padding:8px 0 4px;gap:4px}
@@ -171,7 +175,9 @@
     nav.links a{padding:8px 9px;font-size:13.5px}
     .hero{padding:40px 0 38px}
     .stats .wrap{grid-template-columns:1fr 1fr;gap:16px 8px}
-    .modules,.two,.detail-grid,.cols2{grid-template-columns:1fr}
+    .modules,.two,.detail-grid,.cols2,.fit{grid-template-columns:1fr}
+    .fit article{border-left:0;border-top:1px solid var(--line)}
+    .fit article:first-child{border-top:0}
     .module{min-height:0}
     .detail,.block{padding:22px 18px}
     .sec-head{gap:12px}
@@ -208,6 +214,7 @@
       <a href="#assessment" class="dot-a">Assessment &amp; Rubrics</a>
       <a href="#training" class="dot-t">Teacher Training</a>
       <a href="#yearplan" class="dot-p">ICSE Year Plan</a>
+      <a href="#cambridge" class="dot-c">Cambridge Year Plan</a>
       <a href="#credentials">Credentials</a>
     </nav>
   </div>
@@ -217,30 +224,31 @@
   <div class="wrap hero-grid">
     <div>
       <h1>Beyond the activities: how learning is <em>measured, taught and sequenced</em></h1>
-      <p class="lede">Classroom activities show what happens in a lesson. These three portfolios show the work around the lesson: <strong>how English learning is assessed fairly</strong>, <strong>how teachers are trained and coached to teach it</strong>, and <strong>how five years of ICSE English are planned so each term builds on the last</strong>. Each is presented in detail: the design, the tools, worked examples and the evidence it produces.</p>
+      <p class="lede">Classroom activities show what happens in a lesson. These four portfolios show the work around the lesson: <strong>how English learning is assessed fairly</strong>, <strong>how teachers are trained and coached to teach it</strong>, and <strong>how English is planned across two boards, ICSE Classes 6–10 and Cambridge Stages 7–9 into IGCSE, so each term builds on the last</strong>. Each is presented in detail: the design, the tools, worked examples and the evidence it produces.</p>
       <p class="byline">Asmina Boxwala · Navi Mumbai · Teaching and curriculum development since 2021</p>
     </div>
     <ol class="pathmap">
       <li><a href="#assessment"><span class="no n-a">01</span><span><b>Assessment &amp; Rubrics Portfolio</b><span class="sub">Blueprints · Question design · Analytic rubrics · Marking &amp; moderation</span></span><span class="go">→</span></a></li>
       <li><a href="#training"><span class="no n-t">02</span><span><b>Teacher Training Programme</b><span class="sub">Architecture over 12 weeks · Session plans · Observation · Coaching</span></span><span class="go">→</span></a></li>
       <li><a href="#yearplan"><span class="no n-p">03</span><span><b>ICSE Year Plan &amp; Scope and Sequence</b><span class="sub">Classes 6–10 progression · Term plans · Assessment calendar</span></span><span class="go">→</span></a></li>
+      <li><a href="#cambridge"><span class="no n-c">04</span><span><b>Cambridge Year Plan &amp; Scope and Sequence</b><span class="sub">Stages 7–9 into IGCSE · First Language English · Literature in English</span></span><span class="go">→</span></a></li>
     </ol>
   </div>
 </div>
 
 <div class="stats" aria-label="Portfolio at a glance">
   <div class="wrap">
-    <div class="stat"><b>3 portfolios</b><span>Assessment, teacher training, year planning</span></div>
+    <div class="stat"><b>4 portfolios</b><span>Assessment, teacher training, ICSE and Cambridge planning</span></div>
     <div class="stat"><b>Classes 6–10</b><span>Full ICSE English progression, term by term</span></div>
+    <div class="stat"><b>Stages 7–9 to IGCSE</b><span>Cambridge Lower Secondary into First Language English</span></div>
     <div class="stat"><b>12 weeks</b><span>Teacher training architecture with six modules</span></div>
-    <div class="stat"><b>6 rubrics</b><span>Composition, reading, vocabulary, speaking, listening, literature</span></div>
   </div>
 </div>
 
 <main class="wrap">
 
   <section aria-labelledby="fit-h">
-    <h2 id="fit-h">How the three fit together</h2>
+    <h2 id="fit-h">How the four fit together</h2>
     <p class="intro">Each portfolio answers a different question a school leadership team asks, and each one feeds the next.</p>
     <div class="fit">
       <article>
@@ -257,6 +265,11 @@
         <p class="q">“Does it build, year after year?”</p>
         <h3><i style="color:var(--plan)">03</i>Year plan &amp; sequence</h3>
         <p>The scope and sequence orders skills across Classes 6–10 so performance in the board year is built, not crammed.</p>
+      </article>
+      <article>
+        <p class="q">“Can it travel to another board?”</p>
+        <h3><i style="color:var(--cam)">04</i>Cambridge year plan</h3>
+        <p>The same design method, mapped to Cambridge framework objectives and IGCSE assessment objectives from Stage 7 to the examination years.</p>
       </article>
     </div>
   </section>
@@ -541,12 +554,102 @@
     </div>
   </section>
 
+  <!-- 04 CAMBRIDGE -->
+  <section id="cambridge" class="pathway" data-path="cambridge">
+    <div class="sec-head">
+      <span class="sec-no" style="background:var(--cam)">04</span>
+      <div>
+        <h2>Cambridge Year Plan &amp; Scope and Sequence</h2>
+        <p>The same backward design, planned for the Cambridge pathway: <strong>Lower Secondary English in Stages 7–9</strong>, where reading, writing and speaking and listening are taught as connected strands with grammar embedded inside them, leading into <strong>IGCSE First Language English (0500)</strong> and <strong>IGCSE Literature in English (0475)</strong>. Every unit is mapped to framework learning objectives in the lower years and to the reading and writing assessment objectives in the IGCSE years, so nothing in the examination papers arrives untaught. Select a stage to see it in full, then the sequence and term plans below.</p>
+      </div>
+    </div>
+    <div class="modules" data-modules="cambridge" role="tablist" aria-label="Cambridge year plan stages"></div>
+    <div class="detail" data-detail="cambridge" role="tabpanel"></div>
+
+    <div class="block">
+      <h3>Scope and sequence: Stage 7 to IGCSE</h3>
+      <p>Cambridge rewards learners who can work with texts they have never seen, write for a stated audience and purpose, and explain how a writer achieves an effect. Each strand below is sequenced toward those three demands, with support removed stage by stage.</p>
+      <table>
+        <caption>Strand progression across the Cambridge pathway</caption>
+        <thead><tr><th>Strand</th><th>Stage 7</th><th>Stage 8</th><th>Stage 9</th><th>IGCSE Years 10–11</th></tr></thead>
+        <tbody>
+          <tr><th>Reading</th><td data-label="Stage 7">Explicit meaning, first inferences, wide reading across fiction and non fiction</td><td data-label="Stage 8">Implicit meaning and attitude; comparing viewpoints across texts</td><td data-label="Stage 9">Unseen texts under time; summary in own words; writer’s effects</td><td data-label="IGCSE">Paper 1 discipline: comprehension, summary, language analysis, extended response</td></tr>
+          <tr><th>Writing</th><td data-label="Stage 7">Writing in a range of forms with a clear sense of audience</td><td data-label="Stage 8">Discursive and persuasive writing; structure for deliberate effect</td><td data-label="Stage 9">Directed writing from source texts; descriptive and narrative craft</td><td data-label="IGCSE">Paper 2 discipline: directed writing plus composition, planned and edited under time</td></tr>
+          <tr><th>Vocabulary &amp; language</th><td data-label="Stage 7">Deducing meaning from context; word families and precise choices</td><td data-label="Stage 8">Register, connotation and shades of meaning</td><td data-label="Stage 9">Language choices analysed and imitated: imagery, tone, sentence variety</td><td data-label="IGCSE">Vocabulary range and control assessed inside every written answer</td></tr>
+          <tr><th>Grammar &amp; punctuation</th><td data-label="Stage 7">Sentence variety; punctuation for clarity and effect, taught inside texts</td><td data-label="Stage 8">Complex sentences, cohesion and paragraph links</td><td data-label="Stage 9">Rhetorical punctuation and syntax used deliberately in own writing</td><td data-label="IGCSE">Accuracy as a writing objective: spelling, punctuation and grammar in every task</td></tr>
+          <tr><th>Speaking &amp; listening</th><td data-label="Stage 7">Presenting ideas clearly; discussion roles and turn taking</td><td data-label="Stage 8">Building on others’ ideas; adapting talk to audience</td><td data-label="Stage 9">Sustained presentation, debate and evaluation of talk</td><td data-label="IGCSE">Speaking and listening test preparation where the centre enters learners</td></tr>
+          <tr><th>Literature</th><td data-label="Stage 7">Personal response to poems, stories and plays, supported by the text</td><td data-label="Stage 8">Character, theme and writer’s craft tracked across a whole text</td><td data-label="Stage 9">Extract analysis and unseen poems; quotations selected and explained</td><td data-label="IGCSE">Set poetry, prose and drama plus unseen texts, answered with evidence</td></tr>
+        </tbody>
+      </table>
+      <p class="note">One design difference from ICSE shapes the whole plan: there is no separate grammar section to drill. Grammar is taught and assessed inside reading and writing, so sentence control is practised where it will be marked, in learners’ own compositions and responses.</p>
+    </div>
+
+    <div class="block plain">
+      <h3>Term plans: the IGCSE years</h3>
+      <p>The two IGCSE years are planned so that both papers are familiar long before the examination series. Year 10 builds the full range of task types; Year 11 converts them into timed performance.</p>
+      <table>
+        <caption>Year 10: building the full range</caption>
+        <thead><tr><th>Term</th><th>First Language English focus</th><th>Literature focus</th><th>Assessment</th></tr></thead>
+        <tbody>
+          <tr><th>Term 1</th><td data-label="First Language">Comprehension of explicit and implicit meaning; summary skills in own words</td><td data-label="Literature">Set poetry and prose: first reading, themes and evidence banks</td><td data-label="Assessment">Baseline reading paper; writing task marked to level descriptors</td></tr>
+          <tr><th>Term 2</th><td data-label="First Language">Writer’s effects and language analysis; extended response to reading</td><td data-label="Literature">Set drama; extract questions answered with quotations</td><td data-label="Assessment">Paper 1 in full, marked and moderated</td></tr>
+          <tr><th>Term 3</th><td data-label="First Language">Directed writing from source texts; descriptive and narrative composition</td><td data-label="Literature">Unseen poetry and prose; comparative responses</td><td data-label="Assessment">Paper 2 in full; error pattern review for Year 11</td></tr>
+        </tbody>
+      </table>
+      <table style="margin-top:20px">
+        <caption>Year 11: from range to performance</caption>
+        <thead><tr><th>Term</th><th>First Language English focus</th><th>Literature focus</th><th>Assessment</th></tr></thead>
+        <tbody>
+          <tr><th>Term 1</th><td data-label="First Language">Both papers completed under time; planning routines for directed writing</td><td data-label="Literature">All set texts completed; quotation banks organised by theme</td><td data-label="Assessment">Full mock series in examination conditions</td></tr>
+          <tr><th>Term 2</th><td data-label="First Language">Revision by assessment objective; summary and language tasks drilled</td><td data-label="Literature">Timed extract and unseen practice across poetry, prose and drama</td><td data-label="Assessment">Second mock series; individual target reviews</td></tr>
+          <tr><th>Term 3</th><td data-label="First Language">Final timed papers; editing routines for the last minutes</td><td data-label="Literature">Final revision of set texts; planning answers before writing</td><td data-label="Assessment">Examination readiness checks against past paper standards</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="block">
+      <h3>Assessment design, pathways &amp; feedback</h3>
+      <div class="cols3">
+        <div class="card">
+          <span class="tag tag-c">Objectives</span>
+          <h4>Mapped to assessment objectives</h4>
+          <ul>
+            <li>Lower Secondary units mapped to framework objectives by stage and strand</li>
+            <li>IGCSE tasks mapped to the reading objectives R1–R5 and writing objectives W1–W5</li>
+            <li>Internal papers blueprinted so every objective is assessed each term</li>
+            <li>Checkpoint style papers at the end of Stage 9 to certify readiness for IGCSE</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag tag-c">Pathways</span>
+          <h4>First Language or Second Language</h4>
+          <ul>
+            <li>Learner profile reviewed before entry: First Language English (0500) or English as a Second Language (0510)</li>
+            <li>Bridge units for learners moving from other boards, focused on summary, directed writing and writer’s effects</li>
+            <li>Speaking and listening developed for every learner, whether or not the centre enters the test</li>
+            <li>Support tiered by scaffold, never by expectation, exactly as in the ICSE plan</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag tag-c">Feedback</span>
+          <h4>Marked the Cambridge way</h4>
+          <ul>
+            <li>Level descriptors shared with learners before extended tasks</li>
+            <li>Reading and writing marks reported separately, as the papers report them</li>
+            <li>One next step per task, proved in a redraft or the next timed attempt</li>
+            <li>Moderation against published mark schemes and examiner standards</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- CREDENTIALS -->
   <section id="credentials">
     <div class="sec-head">
       <div>
         <h2>Experience &amp; credentials</h2>
-        <p>The roles behind these three portfolios, and the qualifications that support them.</p>
+        <p>The roles behind these four portfolios, and the qualifications that support them.</p>
       </div>
     </div>
     <div class="two">
@@ -560,7 +663,7 @@
         </ul>
         <h3 style="margin-top:24px">Design method</h3>
         <ul>
-          <li>Backward Design and ADDIE, applied across all three portfolios</li>
+          <li>Backward Design and ADDIE, applied across all four portfolios, ICSE and Cambridge</li>
           <li>Competency mapping, analytic rubrics, differentiated instruction</li>
           <li>Google Classroom, Moodle and Canvas course design</li>
         </ul>
@@ -591,7 +694,7 @@
   <div class="cta">
     <div>
       <h2>Curriculum a school can actually teach from</h2>
-      <p>Based in Navi Mumbai, working across school and language institute settings. Full files behind this site (blueprints, rubrics, session plans, observation tools and complete year plans) are available on request.</p>
+      <p>Based in Navi Mumbai, working across school and language institute settings. Full files behind this site (blueprints, rubrics, session plans, observation tools and complete ICSE and Cambridge year plans) are available on request.</p>
     </div>
     <div class="actions">
       <button class="btn" type="button" id="copyBtn">Copy profile summary</button>
@@ -604,7 +707,7 @@
 <footer class="site">
   <div class="wrap">
     <span>Asmina Boxwala · English Curriculum Developer &amp; Teacher Lead · Navi Mumbai, India</span>
-    <span>Assessment &amp; Rubrics · Teacher Training · ICSE Year Plan</span>
+    <span>Assessment &amp; Rubrics · Teacher Training · ICSE Year Plan · Cambridge Year Plan</span>
   </div>
 </footer>
 
@@ -796,6 +899,68 @@ var PATHWAYS = {
         prompt:"Revise the pattern, not the whole syllabus." },
       fade:["Revision led by the teacher","Group target sessions","Individual plans","Independent, ready for the exam"],
       evidence:"Prelim and mock trajectories, error logs and final target reviews." }
+  ],
+  cambridge: [
+    { no:"Area 1", title:"Stages 7–8 · Foundations",
+      short:"Wide reading, writing for audience, grammar inside texts",
+      outcome:"Learners read widely, write in a range of forms for real audiences, and meet grammar where Cambridge assesses it: inside reading and writing.",
+      activities:[
+        "<b>Three connected strands</b>: reading, writing and speaking and listening planned together in every unit",
+        "<b>Explicit to implicit</b>: comprehension moves from finding information to reading attitude and viewpoint",
+        "<b>Writing for audience and purpose</b>: letters, articles, speeches and stories with register taught explicitly",
+        "<b>Grammar in context</b>: sentence variety and punctuation studied in published texts, then used in own writing"
+      ],
+      sequence:["Read and discuss","Study how the text works","Write in the same form","Review against objectives"],
+      sample:{ title:"Foundation principle",
+        body:"A Stage 7 learner who can say who a text is for, and point to the choices that prove it, is already doing Cambridge reading.",
+        prompt:"Audience first, then technique." },
+      fade:["Model texts and frames","Checklists of features","Prompt and plan only","Independent choice of form"],
+      evidence:"Unit portfolios mapped to framework objectives, with reading and writing assessed separately." },
+    { no:"Area 2", title:"Stage 9 · The Bridge to IGCSE",
+      short:"Unseen texts, summary, directed writing, writer’s effects",
+      outcome:"The bridge year introduces every IGCSE task type while stakes are still low, so Year 10 can deepen rather than introduce.",
+      activities:[
+        "<b>Unseen comprehension</b>: fiction and non fiction answered under gentle time pressure",
+        "<b>Summary in own words</b>: selecting points and rewording them, the skill learners find hardest",
+        "<b>Writer’s effects</b>: how language choices create mood, tone and attitude, with quotations",
+        "<b>Directed writing</b>: using source material to write a speech, letter or article for a stated audience"
+      ],
+      sequence:["Task type taught","Practised with support","Attempted under time","Reviewed by objective"],
+      sample:{ title:"Bridge principle",
+        body:"Summary fails when learners copy. Stage 9 teaches selection first, rewording second, and only then puts the two together under time.",
+        prompt:"Select, then reword, then write." },
+      fade:["Worked examples together","Partially completed tasks","Full tasks, untimed review","Checkpoint style papers"],
+      evidence:"Checkpoint style results at the end of Stage 9, with a readiness profile for IGCSE entry." },
+    { no:"Area 3", title:"IGCSE First Language English (0500)",
+      short:"Paper 1 reading discipline, Paper 2 directed writing and composition",
+      outcome:"Both papers are taught as routines learners can run under time: reading with a plan, writing with a plan, and editing before the end.",
+      activities:[
+        "<b>Paper 1, Reading</b>: comprehension, summary, language analysis and extended response across unseen texts",
+        "<b>Paper 2, Directed Writing</b>: material used, developed and evaluated for a stated form and audience",
+        "<b>Paper 2, Composition</b>: descriptive and narrative craft, planned openings and controlled endings",
+        "<b>Objectives made visible</b>: learners know which reading and writing objectives each question pays for"
+      ],
+      sequence:["Learn the task type","Practise by question","Combine into full papers","Mock, moderate, review"],
+      sample:{ title:"Examination principle",
+        body:"Strong directed writing is not a summary with a greeting. Learners are taught to use the source, develop it, and take a position the audience can feel.",
+        prompt:"Use it, develop it, own it." },
+      fade:["Question level practice","Timed sections","Full papers","Independent revision by objective"],
+      evidence:"Mock trajectories reported by paper and by objective, so revision targets are precise." },
+    { no:"Area 4", title:"IGCSE Literature in English (0475)",
+      short:"Set poetry, prose and drama, plus unseen texts answered with evidence",
+      outcome:"Learners answer on texts they have studied deeply and texts they meet for the first time, with the same habit: a point, a quotation, an explanation.",
+      activities:[
+        "<b>Set texts studied whole</b>: poetry, prose and drama with evidence banks built while reading",
+        "<b>Extract discipline</b>: close reading of a passage, then the wider text brought in to support it",
+        "<b>Unseen poetry and prose</b>: a calm routine for first encounters, taught before it is timed",
+        "<b>Personal response with evidence</b>: opinions welcomed, provided the text is made to prove them"
+      ],
+      sequence:["Read the whole text","Build the evidence bank","Practise extract answers","Timed unseen practice"],
+      sample:{ title:"Literature principle",
+        body:"A quotation dropped into an answer earns little. The marks live in the sentence after it, where the learner explains what the words are doing.",
+        prompt:"Point, quotation, explanation." },
+      fade:["Guided annotation","Evidence banks given","Learners build their own banks","Independent unseen answers"],
+      evidence:"Timed responses across set and unseen texts, moderated against published mark schemes." }
   ]
 };
 
@@ -844,9 +1009,10 @@ var copyBtn = document.getElementById("copyBtn");
 var copyNote = document.getElementById("copyNote");
 copyBtn.addEventListener("click", function(){
   var text = "Asmina Boxwala, English Curriculum Developer & Teacher Lead, Navi Mumbai. " +
-    "Three detailed portfolios: (1) Assessment & Rubrics: ICSE paper blueprints, question design standards, six analytic rubrics, marking and moderation; " +
+    "Four detailed portfolios: (1) Assessment & Rubrics: ICSE paper blueprints, question design standards, six analytic rubrics, marking and moderation; " +
     "(2) Teacher Training Programme: six modules over twelve weeks, session design of 90 minutes, classroom observation and coaching; " +
-    "(3) ICSE Year Plan & Scope and Sequence: Classes 6 to 10 progression across vocabulary, reading, critical thinking, grammar, writing, speaking/listening and literature, with term plans and an assessment calendar. " +
+    "(3) ICSE Year Plan & Scope and Sequence: Classes 6 to 10 progression across vocabulary, reading, critical thinking, grammar, writing, speaking/listening and literature, with term plans and an assessment calendar; " +
+    "(4) Cambridge Year Plan & Scope and Sequence: Lower Secondary Stages 7 to 9 into IGCSE First Language English (0500) and Literature in English (0475), mapped to framework and assessment objectives, with term plans for Years 10 and 11. " +
     "Teacher Lead and ICSE English Teacher at Visghwajyot High School; ETS TOEFL/GRE, PTE, OET and LanguageCert trainer credentials; TESOL/TEFL certificate of 120 hours.";
   function done(){ copyNote.textContent = "Profile summary copied."; }
   function fail(){ copyNote.textContent = "Copy did not work here. The summary is in the Credentials section above."; }
